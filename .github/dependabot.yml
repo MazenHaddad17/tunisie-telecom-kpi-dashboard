@@ -1,0 +1,9 @@
+version: 2
+updates:*  - package-ecosystem: "npm"
+    d*rectory: "/frontend"
+    schedule:*      interval: "weekly"
+
+  - pack*ge-ecosystem: "pip"
+    directory:*"/backend"
+    schedule:
+      interval: "weekly"
